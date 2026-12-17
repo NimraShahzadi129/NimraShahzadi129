@@ -1,88 +1,137 @@
 # Hi, I'm Nimra 👋
 
-### BS Information Technology Graduate
+### BS Information Technology Graduate | Cloud Computing Learner
 
-I'm an IT graduate focused on building practical software projects while developing my skills in programming, software development, and data-related technologies.
+I'm an IT graduate interested in Cloud Computing, Microsoft Azure, and Software Development. Currently, I'm pursuing Cloud Computing training through PSEB at Arfa Software Technology Park, Lahore, where I'm developing hands-on experience with cloud infrastructure, deployment, and modern technologies.
 
-* 🐍 Working with Python and Java
-* 🗄️ Familiar with SQL and SQLite
-* 📱 Experience in Android development
-* 💻 Interested in Software Development, Web Development, and Data Science
-* 🚀 Continuously building and improving practical projects
+I believe in learning by building practical projects, exploring new technologies, and solving real-world problems.
 
-## 🛠️ Skills
+- ☁️ Exploring Microsoft Azure and Cloud Computing
+- 🐳 Working with Docker and Kubernetes
+- 🖥️ Practicing Linux and cloud infrastructure management
+- 💻 Background in Python, Java, and Web Development
+- 🗄️ Currently learning database technologies
+- 🚀 Continuously building and improving practical projects
 
-### Programming
+## 🛠️ Technical Skills
 
-* Python
-* Java
-* C++
-* C#
-* JavaScript
+### ☁️ Cloud Computing & DevOps
+- Microsoft Azure
+- Azure Virtual Machines
+- Azure Virtual Networks
+- Azure Load Balancer
+- Azure Blob Storage
+- Azure Functions
+- Azure Key Vault
+- Azure Container Registry (ACR)
+- Azure Kubernetes Service (AKS)
+- ARM Templates
+- Docker
+- Kubernetes
 
-### Web Development
+### 💻 Programming
+- Python
+- Java
+- C++
+- C#
+- JavaScript
 
-* HTML
-* CSS
-* JavaScript
-* SQL
+### 🌐 Web Development
+- HTML
+- CSS
+- JavaScript
+- Node.js
 
-### Mobile Development
+### 🗄️ Databases
+- SQL
+- SQLite
+- PostgreSQL (learning)
 
-* Android Development
-* XML
-* SQLite
-* React Native
+### 📱 Mobile Development
+- Android Development
+- XML
+- React Native
 
-### Tools
-
-* VS Code
-* Visual Studio
-* Android Studio
-* Git
-* GitHub
+### 🔧 Tools & Platforms
+- Git & GitHub
+- VS Code
+- Visual Studio
+- Android Studio
+- Linux / Ubuntu
 
 ## 🚀 Projects
 
-### 📊 GCB-SKP Attendance Management System
+### ☁️ Azure Cloud Projects
 
-**React Native | SQL | SQLite**
+**1. Containerized Application Deployment on Azure AKS**
 
-A mobile attendance management system with role-based access for teachers, HODs, registrar, and principal, with online/offline functionality.
+Technologies: Docker, Azure Container Registry, Kubernetes, AKS
 
-**Status:** 🚧 Ongoing
+- Built and managed Docker images.
+- Pushed container images to Azure Container Registry.
+- Deployed containerized applications on Azure Kubernetes Service.
+- Configured Kubernetes deployments, services, and ConfigMaps.
 
-### 🗳️ E-Voting Website
+**2. Azure Serverless Image Compression**
 
-**HTML | CSS | JavaScript | SQL**
+Technologies: Azure Blob Storage, Azure Functions, Node.js, Sharp
 
-A web-based voting system focused on authentication, voting functionality, data handling, and a user-friendly interface.
+- Configured Blob Storage for image uploads.
+- Implemented a Blob-triggered Azure Function.
+- Automated image compression using Sharp.
 
-### 🏥 Healthcare Android App
+**3. Azure Key Vault & Managed Identity**
 
-**Java | XML | SQLite**
+Technologies: Azure Key Vault, RBAC, Linux, Azure VM
+
+- Configured Azure Key Vault for secret management.
+- Implemented Managed Identity authentication.
+- Practiced role-based access control for secure resource access.
+
+### 💻 Software Development Projects
+
+**1. GCB-SKP Attendance Management System**
+
+Technologies: React Native, SQL, SQLite
+
+A mobile attendance management system with role-based access for teachers, HODs, registrar, and principal, including online/offline functionality.
+
+Status: 🚧 Ongoing
+
+**2. E-Voting Website**
+
+Technologies: HTML, CSS, JavaScript, SQL
+
+A web-based voting system focused on authentication, voting functionality, data handling, and user-friendly interface design.
+
+**3. Healthcare Android App**
+
+Technologies: Java, XML, SQLite
 
 An Android application for managing healthcare records, including patient registration, appointment scheduling, and data storage.
 
 ## 📜 Certifications
 
-* Python for Everybody — Coursera
-* Elements of AI
-* Introduction to Federated Learning
-* What is Data Science — IBM
+- Python for Everybody — Coursera
+- Elements of AI
+- Introduction to Federated Learning
+- What is Data Science — IBM
 
 ## 🎯 Areas of Interest
 
-* Data Science & Data Analytics
-* Software Development
-* Web Development
-* Mobile Application Development
+- Cloud Computing & Microsoft Azure
+- DevOps & Cloud Infrastructure
+- Software Development
+- Web & Mobile Application Development
+- Database Technologies
 
 ## 🌐 Languages
 
-* Urdu — Native
-* English — Fluent
-* Punjabi — Native
-* Turkish — In Progress
+- Urdu — Native
+- English — Fluent
+- Punjabi — Native
+- Turkish — In Progress
 
+---
 
+*Always learning, building, and exploring new technologies.*
